@@ -35,6 +35,6 @@
     "typescript": "^3.8.3"
   },
   "dependencies": {
-    "woodcutter": "^2.1.2"
+    "woodcutter": "^3.0.0"
   }
 }
